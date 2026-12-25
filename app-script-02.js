@@ -1,0 +1,1 @@
+window.SUPABASE_URL='https://ctkrzmzydcgzbotnuahe.supabase.co';window.SUPABASE_ANON_KEY='sb_publishable_vuO_uV6gf_E8NYj6X67nOQ_wsU2cxle';window.SDTC_TURNSTILE_KEY='';

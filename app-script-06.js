@@ -1,0 +1,1 @@
+document.addEventListener('click',e=>{const b=e.target.closest('[data-nv]');if(!b)return;const k=b.dataset.nv;if(k==='top'){scrollTo({top:0,behavior:'smooth'});return}const el=k==='find'?document.querySelector('#app main section.box'):document.getElementById('resbox');if(el)el.scrollIntoView({behavior:'smooth',block:'start'})});
